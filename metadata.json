@@ -1,0 +1,6 @@
+{
+  "name": "Kos Griyatala",
+  "description": "Aplikasi manajemen rumah kos modern untuk mengelola kamar, penyewa, pengingat jatuh tempo WhatsApp, dan keuangan bulanan Kos Griyatala.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
